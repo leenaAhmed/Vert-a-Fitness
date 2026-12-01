@@ -1,0 +1,22 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1a1a1a;
+  background: #f6f7f9;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  background: #111;
+  color: #fff;
+}
+.header nav { display: flex; gap: 16px; }
+.header a { color: #bbb; text-decoration: none; }
+.header a.active { color: #fff; font-weight: 600; }
+
+.content { padding: 24px; }
