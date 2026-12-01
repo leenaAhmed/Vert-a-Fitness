@@ -5,6 +5,7 @@ services:
     name: vertea
     runtime: node
     plan: free
+    region: frankfurt # keep the Turso database in the same region (AWS eu-central-1)
     branch: main
     buildCommand: npm ci --include=dev && npm run build
     startCommand: npm start
