@@ -8,3 +8,9 @@ dist
 .idea
 .vscode/*
 !.vscode/extensions.json
+
+# SQLite database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
